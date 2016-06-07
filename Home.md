@@ -3,3 +3,8 @@
 * Run optimizer on partial data (attempt to forecast)
 * Make K_v (or anything else) a fn of time
 * Sensitivity of params
+* Adapt to CHIKV
+* Work with other sets of data
+* More Q functions
+
+*Two susceptible human groups???
