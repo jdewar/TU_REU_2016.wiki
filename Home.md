@@ -6,5 +6,6 @@
 * Adapt to CHIKV
 * Work with other sets of data
 * More Q functions
+*familiarize with data
 
 *Two susceptible human groups???
