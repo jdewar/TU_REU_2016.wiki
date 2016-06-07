@@ -1,5 +1,5 @@
 * Be able to optimize over proportion of susceptible population
-~ Handle data that starts w/ 0 cases ~
+* ~Handle data that starts w/ 0 cases~
 * Run optimizer on partial data (attempt to forecast)
 * Make K_v (or anything else) a fn of time
 * Sensitivity of params
