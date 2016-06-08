@@ -1,5 +1,4 @@
-* familiarize with data
-* Work with other sets of data
+
 * Adapt to CHIKV
 * More Q functions - Sensitivity of params
 * Be able to optimize over proportion of susceptible population
@@ -10,3 +9,5 @@
 ***
 
 * **Handle data that starts w/ 0 cases - CHECK!**
+* **familiarize with data**
+* **Work with other sets of data**
