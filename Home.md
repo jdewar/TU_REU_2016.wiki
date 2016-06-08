@@ -7,7 +7,7 @@
 * Two susceptible human groups???
 
 ***
-
-* **Handle data that starts w/ 0 cases - CHECK!**
+**CHECK!**
+* **Handle data that starts w/ 0 cases**
 * **familiarize with data**
 * **Work with other sets of data**
