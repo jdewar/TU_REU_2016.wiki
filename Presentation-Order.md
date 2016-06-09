@@ -5,8 +5,7 @@ why it is important to study
 show SIR graph  
 limitations/assumptions  
 **What we did with SIR**  
-optimized it to match data (show graph)  
-BUT it doesn't work (show residual)  
+optimized it to match data (show graph)   
 sensitivity analysis (show contour)  
 **What we are doing now/did with SEIR SEI**  
 discuss new parameters (birth/death) and adding vector that makes it more accurate than SIR  
