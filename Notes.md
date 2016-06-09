@@ -4,4 +4,4 @@ Confirmed case: a suspected case with any specific CHIK test (viral isolation, R
 
 Good data on our countries (except St. Barthelemy): http://www.paho.org/hq/index.php?option=com_docman&task=doc_download&gid=23535&Itemid=270&lang=en
 
-This site makes the claim Martinique was the first infected caribbean country w/ ChikV: http://afludiary.blogspot.com/2015/11/cdc-updated-travel-notices-chikungunya.html
+This site makes the claim Saint Martin was the first infected caribbean country w/ ChikV: http://afludiary.blogspot.com/2015/11/cdc-updated-travel-notices-chikungunya.html
