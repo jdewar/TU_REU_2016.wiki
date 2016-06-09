@@ -1,6 +1,5 @@
 * More Q functions - Sensitivity of params
 * Run optimizer on partial data (attempt to forecast)
-* Make K_v (or anything else) a fn of time
 * Two susceptible human groups???
 
 ***
@@ -11,3 +10,4 @@
 * **Work with other sets of data**
 * **Determine when epidemic 'started' for countries that model well**
 * **Plot/analyze residuals**
+* **Make K_v (or anything else) a fn of time**
