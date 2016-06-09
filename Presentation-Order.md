@@ -3,7 +3,7 @@ why it is important to study
 **Basic Model Components**  
 **SIR Equation**  
 show SIR graph  
-limitations/assumptions  
+limitations/assumptions (include R0)  
 **What we did with SIR**  
 optimized it to match data (show graph)   
 sensitivity analysis (show contour)  
