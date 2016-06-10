@@ -9,3 +9,7 @@ Good demographic/economic/etc data on our countries (except St. Barthelemy): htt
 This site makes the claim Saint Martin was the first infected caribbean country w/ ChikV: http://afludiary.blogspot.com/2015/11/cdc-updated-travel-notices-chikungunya.html
 
 Here is a paper concerning the beginning of the outbreak: http://www.eurosurveillance.org/ViewArticle.aspx?ArticleId=20759
+
+***
+
+Suggested citation: Pan American Health Organization. Country Profiles on NonCommunicable Diseases. Washington, D.C.: 2012
